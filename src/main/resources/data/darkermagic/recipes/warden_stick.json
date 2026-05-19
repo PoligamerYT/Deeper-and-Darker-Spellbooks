@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "catergory": "misc",
+  "pattern": [
+    "DB",
+    "BD"
+  ],
+  "key": {
+    "B": {
+      "item": "deeperdarker:sculk_bone"
+    },
+    "D": {
+      "item": "deeperdarker:soul_dust"
+    }
+  },
+
+  "result": {
+    "item": "darkermagic:warden_stick"
+  }
+}

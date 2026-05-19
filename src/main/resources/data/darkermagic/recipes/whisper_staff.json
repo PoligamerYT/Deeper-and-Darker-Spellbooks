@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "catergory": "misc",
+  "pattern": [
+    " CS",
+    " WC",
+    "P  "
+  ],
+  "key": {
+    "P": {
+      "item": "irons_spellbooks:weapon_parts"
+    },
+    "W": {
+      "item": "darkermagic:warden_stick"
+    },
+    "C": {
+      "item": "deeperdarker:soul_crystal"
+    },
+    "S": {
+      "item": "deeperdarker:sonorous_staff"
+    }
+  },
+
+  "result": {
+    "item": "darkermagic:whisper_staff"
+  }
+}

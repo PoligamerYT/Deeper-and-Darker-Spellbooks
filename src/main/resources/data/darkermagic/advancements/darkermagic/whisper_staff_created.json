@@ -1,0 +1,32 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "item": "darkermagic:whisper_staff"
+    },
+    "title": {
+      "translate": "advancements.darkermagic.whisper_staff_obtain.title"
+    },
+    "description": {
+      "translate": "advancements.darkermagic.whisper_staff_obtain.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "deeperdarker:main/obtain_sonorous_staff",
+  "criteria": {
+    "requirement": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "darkermagic:whisper_staff"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  }
+}

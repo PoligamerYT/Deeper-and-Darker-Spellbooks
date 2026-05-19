@@ -1,0 +1,32 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "item": "darkermagic:volume_of_the_deep"
+    },
+    "title": {
+      "translate": "advancements.darkermagic.spell_book_volume_of_the_deep.title"
+    },
+    "description": {
+      "translate": "advancements.darkermagic.spell_book_volume_of_the_deep.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "irons_spellbooks:irons_spellbooks/spell_book_netherite",
+  "criteria": {
+    "requirement": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "darkermagic:volume_of_the_deep"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  }
+}

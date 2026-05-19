@@ -1,0 +1,51 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "item": "darkermagic:warden_mage_chestplate"
+    },
+    "title": {
+      "translate": "advancements.darkermagic.full_set_warden_mage.title"
+    },
+    "description": {
+      "translate": "advancements.darkermagic.full_set_warden_mage.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "irons_spellbooks:irons_spellbooks/root",
+  "criteria": {
+    "warden_mage_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "darkermagic:warden_mage_helmet"
+            ]
+          },
+          {
+            "items": [
+              "darkermagic:warden_mage_chestplate"
+            ]
+          },
+          {
+            "items": [
+              "darkermagic:warden_mage_leggings"
+            ]
+          },
+          {
+            "items": [
+              "darkermagic:warden_mage_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["warden_mage_armor"]],
+  "rewards": {
+    "experience": 75
+  }
+}

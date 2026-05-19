@@ -1,0 +1,6 @@
+{
+  "parent": "darkermagic:displaysettings/whisper_staff_display",
+  "textures": {
+    "layer0": "darkermagic:item/whisper_staff"
+  }
+}
