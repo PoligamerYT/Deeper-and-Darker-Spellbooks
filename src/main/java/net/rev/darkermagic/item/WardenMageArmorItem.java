@@ -1,14 +1,9 @@
 package net.rev.darkermagic.item;
 
 import io.redspace.ironsspellbooks.item.armor.ImbuableChestplateArmorItem;
-import net.minecraft.client.model.HumanoidModel;
-import net.minecraft.world.entity.EquipmentSlot;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.client.extensions.common.IClientItemExtensions;
-import net.rev.darkermagic.client.renderer.armor.WardenMageArmorRenderer;
+import net.rev.darkermagic.client.renderer.armor.WardenMageArmorExtensions;
 import net.rev.darkermagic.registeries.DDISSArmorMaterials;
-import org.jetbrains.annotations.NotNull;
 import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
 import software.bernie.geckolib.renderer.GeoArmorRenderer;
 import software.bernie.geckolib.util.GeckoLibUtil;
@@ -24,19 +19,7 @@ public final class WardenMageArmorItem extends ImbuableChestplateArmorItem {
 
     @Override
     public void initializeClient(Consumer<IClientItemExtensions> consumer) {
-        consumer.accept(new IClientItemExtensions() {
-            private GeoArmorRenderer<?> renderer;
-
-            @Override
-            public @NotNull HumanoidModel<?> getHumanoidArmorModel(LivingEntity livingEntity, ItemStack itemStack, EquipmentSlot equipmentSlot, HumanoidModel<?> original) {
-                if (this.renderer == null)
-                    this.renderer = new WardenMageArmorRenderer();
-
-                this.renderer.prepForRender(livingEntity, itemStack, equipmentSlot, original);
-
-                return this.renderer;
-            }
-        });
+        WardenMageArmorExtensions.register(consumer);
     }
 
     @Override
